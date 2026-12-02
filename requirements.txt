@@ -1,5 +1,4 @@
-bs4
-fact_car_parts_live
+beautifulsoup4
 pandas
 playwright
 sqlalchemy
