@@ -6,3 +6,4 @@ data/bronze/*.json
 data/silver/*.csv
 data/gold/*.csv
 .env
+car_parts_handover.zip 
