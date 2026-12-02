@@ -1,0 +1,5 @@
+﻿part_number,part_name,category,market,price,currency,in_stock,source_url,scraped_at
+04E115561H,VW Oil Filter Genuine,Filters,EG,670.0,EGP,True,https://example.com/eg-oil-filter,2026-12-01T18:55:45.452756+00:00
+04E115561H,VW Oil Filter Genuine,Filters,INTL,9.5,USD,True,https://example.com/intl-oil-filter,2026-12-01T18:55:45.452756+00:00
+GDB1762,Front Brake Pads Hyundai,Brakes,EG,2500.0,EGP,False,https://example.com/eg-brake-pads,2026-12-01T18:55:45.452756+00:00
+GDB1762,Front Brake Pads Hyundai,Brakes,INTL,28.0,USD,True,https://example.com/intl-brake-pads,2026-12-01T18:55:45.452756+00:00
