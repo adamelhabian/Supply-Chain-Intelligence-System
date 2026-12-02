@@ -1,0 +1,27 @@
+services: 
+  postgres: 
+    image: postgres:15 
+    container_name: postgres_car_parts 
+    environment: 
+      POSTGRES_USER: admin 
+      POSTGRES_PASSWORD: adminpassword 
+      POSTGRES_DB: car_parts_db 
+    ports: 
+      - "5432:5432" 
+    volumes: 
+      - pgdata:/var/lib/postgresql/data 
+  pipeline: 
+    build: . 
+    container_name: car_parts_pipeline_app 
+    depends_on: 
+      - postgres 
+    environment: 
+      DB_HOST: postgres 
+      DB_PORT: 5432 
+      DB_NAME: car_parts_db 
+      DB_USER: admin 
+      DB_PASSWORD: adminpassword 
+    volumes: 
+      - .:/app 
+volumes: 
+  pgdata:

@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+archive_old/
+data/bronze/*.json
+data/silver/*.csv
+data/gold/*.csv
+.env
