@@ -1,0 +1,5 @@
+bs4
+fact_car_parts_live
+pandas
+playwright
+sqlalchemy
