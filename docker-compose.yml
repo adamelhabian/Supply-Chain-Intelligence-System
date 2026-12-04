@@ -1,27 +1,19 @@
 services: 
-  postgres: 
-    image: postgres:15 
-    container_name: postgres_car_parts 
+  airflow: 
+    image: apache/airflow:2.9.3-python3.11 
+    container_name: suez_canal_airflow 
+    restart: unless-stopped 
     environment: 
-      POSTGRES_USER: admin 
-      POSTGRES_PASSWORD: adminpassword 
-      POSTGRES_DB: car_parts_db 
+      - AIRFLOW__CORE__EXECUTOR=SequentialExecutor 
+      - AIRFLOW__CORE__LOAD_EXAMPLES=False 
+      - AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION=False 
+      - _AIRFLOW_WWW_USER_USERNAME=admin 
+      - _AIRFLOW_WWW_USER_PASSWORD=admin 
     ports: 
-      - "5432:5432" 
+      - "8080:8080" 
     volumes: 
-      - pgdata:/var/lib/postgresql/data 
-  pipeline: 
-    build: . 
-    container_name: car_parts_pipeline_app 
-    depends_on: 
-      - postgres 
-    environment: 
-      DB_HOST: postgres 
-      DB_PORT: 5432 
-      DB_NAME: car_parts_db 
-      DB_USER: admin 
-      DB_PASSWORD: adminpassword 
-    volumes: 
-      - .:/app 
-volumes: 
-  pgdata:
+      - ./airflow/dags:/opt/airflow/dags 
+      - ./airflow/logs:/opt/airflow/logs 
+      - ./airflow/plugins:/opt/airflow/plugins 
+      - .:/opt/project 
+    command: standalone 

@@ -1,3 +1,0 @@
-@echo off 
-cd /d D:\car_parts_pipeline 
-C:\Users\Alrahma\AppData\Local\Python\pythoncore-3.14-64\python.exe scraper.py && C:\Users\Alrahma\AppData\Local\Python\pythoncore-3.14-64\python.exe pipeline.py && docker exec postgres_car_parts psql -U admin -d car_parts_db -c "\copy (SELECT * FROM fact_car_parts_live) TO STDOUT WITH CSV HEADER" > handover\fact_car_parts_live.csv && docker exec postgres_car_parts psql -U admin -d car_parts_db -c "\copy (SELECT * FROM vw_market_demand_gap) TO STDOUT WITH CSV HEADER" > handover\vw_market_demand_gap.csv && powershell -Command "Compress-Archive -Path handover\* -DestinationPath car_parts_handover.zip -Force"
