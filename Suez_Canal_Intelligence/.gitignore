@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+airflow/logs/
+*.log
+*.vhdx
+*.bak

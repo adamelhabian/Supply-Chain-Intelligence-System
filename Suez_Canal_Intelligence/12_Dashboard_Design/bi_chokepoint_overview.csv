@@ -1,0 +1,29 @@
+﻿portid,fullname,is_suez_canal,vessel_count_total,vessel_count_container,vessel_count_tanker,vessel_count_dry_bulk,industry_top1
+chokepoint1,Suez Canal,True,19787.0,5513.0,6418.0,5222.0,Mineral Products
+chokepoint2,Panama Canal,False,11020.0,2712.0,4507.0,2412.0,Mineral Products
+chokepoint3,Bosporus Strait,False,35125.0,3015.0,8555.0,8058.0,Mineral Products
+chokepoint4,Bab el-Mandeb Strait,False,19306.0,5062.0,6424.0,5228.0,Mineral Products
+chokepoint5,Malacca Strait,False,71451.0,18154.0,27469.0,18336.0,Mineral Products
+chokepoint6,Strait of Hormuz,False,32496.0,5274.0,19540.0,5414.0,Mineral Products
+chokepoint7,Cape of Good Hope,False,21531.0,3493.0,4706.0,11736.0,Mineral Products
+chokepoint8,Gibraltar Strait,False,47801.0,11698.0,15666.0,10466.0,Mineral Products
+chokepoint9,Dover Strait,False,60580.0,12535.0,21126.0,8224.0,Mineral Products
+chokepoint10,Oresund Strait,False,17833.0,2135.0,4318.0,2248.0,Mineral Products
+chokepoint11,Taiwan Strait,False,88436.0,31190.0,20406.0,23626.0,Mineral Products
+chokepoint12,Korea Strait,False,82119.0,20682.0,22732.0,15163.0,Mineral Products
+chokepoint13,Tsugaru Strait,False,16440.0,3867.0,4443.0,4907.0,Mineral Products
+chokepoint14,Luzon Strait,False,25748.0,2438.0,8950.0,11846.0,Mineral Products
+chokepoint15,Lombok Strait,False,12918.0,70.0,2616.0,9566.0,Mineral Products
+chokepoint16,Ombai Strait,False,4084.0,476.0,1355.0,1848.0,Mineral Products
+chokepoint17,Bohai Strait,False,64100.0,7801.0,13290.0,34891.0,Mineral Products
+chokepoint18,Torres Strait,False,3308.0,540.0,739.0,1570.0,Mineral Products
+chokepoint19,Sunda Strait,False,10393.0,1141.0,4069.0,3873.0,Mineral Products
+chokepoint20,Makassar Strait,False,19117.0,722.0,1909.0,15616.0,Mineral Products
+chokepoint21,Magellan Strait,False,1426.0,110.0,359.0,790.0,Mineral Products
+chokepoint22,Yucatan Channel,False,16416.0,3346.0,8402.0,2915.0,Mineral Products
+chokepoint23,Windward Passage,False,5600.0,2696.0,766.0,691.0,Mineral Products
+chokepoint24,Mona Passage,False,3714.0,1230.0,899.0,913.0,Mineral Products
+chokepoint25,Balabac Strait,False,3794.0,337.0,1286.0,1694.0,
+chokepoint26,Bering Strait,False,294.0,23.0,128.0,51.0,
+chokepoint27,Mindoro Strait,False,16493.0,584.0,1334.0,13455.0,
+chokepoint28,Kerch Strait,False,10390.0,64.0,2559.0,527.0,
